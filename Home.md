@@ -26,7 +26,7 @@ Welcome to the cum zone! (або автор дуже lazy, тому велико
 
 [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction) -- додає до гри чотирьох унікальних босів. Щоб скрафтити `beacon` вам тепер потрібно вбити кожного з них.
 
-[Comforts](https://github.com/illusivesoulworks/comforts/wiki) -- додає до кри спальник та гамак. Гамак дає можливість пропустити ніч, а спальник при використанні не змінює точку респавну на відміну від ліжка.
+[Comforts](https://github.com/illusivesoulworks/comforts/wiki) -- додає до гри спальник та гамак. Гамак дає можливість пропустити день, а спальник при використанні не змінює точку респавну на відміну від ліжка.
 
 Моди [Farmer's delight](https://github.com/vectorwing/FarmersDelight/wiki) та [Expanded delight](https://github.com/ianm1647/expandeddelight/issues/1) додають до гри багато типів інгредієнтів, страв та інвенатрю для іх створення.
 
