@@ -38,7 +38,17 @@ Welcome to the cum zone! (або автор дуже lazy, тому велико
 
 __Carrier__ -- беріть в руки сундуки, тварин та інш. при натиску `Shift+RightClick` та переносіть їх.
 
+__Falling Tree__ -- мод з сімейства treecapitator. Зажміть `Shift` поки рубите дерева та не напрягайтесь.
+
 __Explorer's compass + Nature's compass__ -- компаси, що допоможуть вам знайти необхідну структуру або біом, крафт зробив більш важким, щоб вам було цікавіше.
 
 [Better Nether](https://github.com/paulevsGitch/BetterNether/wiki) + [Better End](https://github.com/paulevsGitch/BetterEnd/wiki) -- не тільки змінюють генерацію відповідних вимірів, а і додають нові руди та геймплейні механіки.
+
+__Xaero's minimap + Xaero's world map__ -- мінімапа та мапа, що відкривається на `M`.
+
+__Client Tweaks__ -- набір маленьких змін до ваніли, дивіться меню конфігурації.
+
+[MouseTweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) -- покращує керування в інвентарі.
+
+
 
