@@ -54,5 +54,5 @@ __Inventory HUD+__ -- додає декілька віджетів до HUD. Д�
 
 [Light Overlay](https://www.curseforge.com/minecraft/mc-mods/light-overlay) -- натисніть `F7` та побачите де будуть спавнитись моби.
 
-
+__Equipment Compare__ -- зажміть `Shift` та порівняйте броню з тією, що зараз на вас.
 
