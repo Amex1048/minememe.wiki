@@ -36,19 +36,23 @@ Welcome to the cum zone! (або автор дуже lazy, тому велико
 
 Моди [Farmer's delight](https://github.com/vectorwing/FarmersDelight/wiki) та [Expanded delight](https://github.com/ianm1647/expandeddelight/issues/1) додають до гри багато типів інгредієнтів, страв та інвентарю для їх створення.
 
+[Better Nether](https://github.com/paulevsGitch/BetterNether/wiki) + [Better End](https://github.com/paulevsGitch/BetterEnd/wiki) -- не тільки змінюють генерацію відповідних вимірів, а і додають нові руди та геймплейні механіки.
+
 __Carrier__ -- беріть в руки сундуки, тварин та інш. при натиску `Shift+RightClick` та переносіть їх.
 
 __Falling Tree__ -- мод з сімейства treecapitator. Зажміть `Shift` поки рубите дерева та не напрягайтесь.
 
 __Explorer's compass + Nature's compass__ -- компаси, що допоможуть вам знайти необхідну структуру або біом, крафт зробив більш важким, щоб вам було цікавіше.
 
-[Better Nether](https://github.com/paulevsGitch/BetterNether/wiki) + [Better End](https://github.com/paulevsGitch/BetterEnd/wiki) -- не тільки змінюють генерацію відповідних вимірів, а і додають нові руди та геймплейні механіки.
-
 __Xaero's minimap + Xaero's world map__ -- мінімапа та мапа, що відкривається на `M`.
 
 __Client Tweaks__ -- набір маленьких змін до ваніли, дивіться меню конфігурації.
 
 [MouseTweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) -- покращує керування в інвентарі.
+
+__Inventory HUD+__ -- додає декілька віджетів до HUD. Дуже просто сконфігурувати під себе або взагалі вимкнути мод в налаштуваннях.
+
+[Light Overlay](https://www.curseforge.com/minecraft/mc-mods/light-overlay) -- натисніть `F7` та побачите де будуть спавнитись моби.
 
 
 
