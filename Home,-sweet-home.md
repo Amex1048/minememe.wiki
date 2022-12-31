@@ -28,7 +28,7 @@ Welcome to the cum zone! (або автор дуже lazy, тому велико
 
 Мод [Charm](https://svenhjol.github.io/Charm/sections/automation) -- збірка великої кількості фіксів та маленьких змін до ванільної гри. Опис кожного фіксу наведено в налаштуваннях (наведіться на назву), тому звертайтесь до них. 
 
-[sihywtcamd](https://www.curseforge.com/minecraft/mc-mods/sihywtcamd) + [Creeper AI Updated](https://www.curseforge.com/minecraft/mc-mods/creeper-ai-updated) -- роблять мобів реально складними, а вас більш слабким.
+[sihywtcamc](https://www.curseforge.com/minecraft/mc-mods/sihywtcamc) + [Creeper AI Updated](https://www.curseforge.com/minecraft/mc-mods/creeper-ai-updated) + [Eldrich mobs](https://www.curseforge.com/minecraft/mc-mods/eldritch-mobs) -- роблять мобів та комбат складніше.
 
 [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction) -- додає до гри чотирьох унікальних босів. Щоб скрафтити `beacon` вам тепер потрібно вбити кожного з них.
 
